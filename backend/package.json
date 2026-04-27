@@ -1,0 +1,10 @@
+{
+  "name": "bug-tracking-management-system-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "find app public -name '*.php' -print0 | xargs -0 -n1 php -l",
+    "db:migrate": "php public/index.php migrate",
+    "db:seed": "php public/index.php seed"
+  }
+}

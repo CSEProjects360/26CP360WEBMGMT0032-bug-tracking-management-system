@@ -1,0 +1,491 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Bug Tracking Projects",
+    "Bug Tracking Tasks",
+    "Bug Tracking Issues",
+    "Bug Tracking Milestones",
+    "Bug Tracking Team Members"
+  ],
+  "departments": [
+    "Project Admin",
+    "Project Manager",
+    "Developer",
+    "Reviewer"
+  ],
+  "records": [
+    {
+      "title": "Bug Tracking Bug Ticket",
+      "description": "Project Code: BTP-2026-0001 | Name: Aarav Sharma | Category: Bug Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Bug Tracking Milestone Review",
+      "description": "Project Code: BTP-2026-0002 | Name: Diya Patel | Category: Bug Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Bug Tracking Release Checklist",
+      "description": "Project Code: BTP-2026-0003 | Name: Rohan Mehta | Category: Bug Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Bug Tracking Sprint Task",
+      "description": "Project Code: BTP-2026-0004 | Name: Ananya Rao | Category: Bug Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Bug Tracking Bug Ticket",
+      "description": "Project Code: BTP-2026-0005 | Name: Kabir Singh | Category: Bug Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Bug Tracking Milestone Review",
+      "description": "Project Code: BTP-2026-0006 | Name: Isha Nair | Category: Bug Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Bug Tracking Release Checklist",
+      "description": "Project Code: BTP-2026-0007 | Name: Arjun Verma | Category: Bug Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Bug Tracking Sprint Task",
+      "description": "Project Code: BTP-2026-0008 | Name: Meera Iyer | Category: Bug Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Bug Tracking Bug Ticket",
+      "description": "Project Code: BTP-2026-0009 | Name: Vivaan Joshi | Category: Bug Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Bug Tracking Milestone Review",
+      "description": "Project Code: BTP-2026-0010 | Name: Sara Khan | Category: Bug Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Assign Task",
+      "amount": 100,
+      "note": "Assign Task for bug tracking with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Resolve Issue",
+      "amount": 200,
+      "note": "Resolve Issue for bug tracking with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Release Milestone",
+      "amount": 300,
+      "note": "Release Milestone for bug tracking with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "BugTrackingProject",
+      "plural": "Bug Tracking Projects",
+      "route": "/bug-tracking-projects",
+      "seed": [
+        {
+          "projectCode": "BTP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Bug Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "clientName": "Aarav Sharma",
+          "deadline": "2026-05-01",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "projectCode": "BTP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Bug Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "clientName": "Diya Patel",
+          "deadline": "2026-05-02",
+          "title": "Bug Tracking Milestone Review"
+        },
+        {
+          "projectCode": "BTP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Bug Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "clientName": "Rohan Mehta",
+          "deadline": "2026-05-03",
+          "title": "Bug Tracking Release Checklist"
+        },
+        {
+          "projectCode": "BTP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Bug Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "clientName": "Ananya Rao",
+          "deadline": "2026-05-04",
+          "title": "Bug Tracking Sprint Task"
+        },
+        {
+          "projectCode": "BTP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Bug Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "clientName": "Kabir Singh",
+          "deadline": "2026-05-05",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "projectCode": "BTP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Bug Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "clientName": "Isha Nair",
+          "deadline": "2026-05-06",
+          "title": "Bug Tracking Milestone Review"
+        },
+        {
+          "projectCode": "BTP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Bug Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "clientName": "Arjun Verma",
+          "deadline": "2026-05-07",
+          "title": "Bug Tracking Release Checklist"
+        },
+        {
+          "projectCode": "BTP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Bug Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "clientName": "Meera Iyer",
+          "deadline": "2026-05-08",
+          "title": "Bug Tracking Sprint Task"
+        },
+        {
+          "projectCode": "BTP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Bug Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "clientName": "Vivaan Joshi",
+          "deadline": "2026-05-09",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "projectCode": "BTP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Bug Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "clientName": "Sara Khan",
+          "deadline": "2026-05-10",
+          "title": "Bug Tracking Milestone Review"
+        }
+      ]
+    },
+    {
+      "name": "BugTrackingTask",
+      "plural": "Bug Tracking Tasks",
+      "route": "/bug-tracking-tasks",
+      "seed": [
+        {
+          "taskCode": "BTT-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Bug Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "taskNo": "BTT-2026-0001",
+          "priority": "High",
+          "dueDate": "2026-05-01",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "taskCode": "BTT-2026-0002",
+          "name": "Diya Patel",
+          "category": "Bug Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "taskNo": "BTT-2026-0002",
+          "priority": "Medium",
+          "dueDate": "2026-05-02",
+          "title": "Bug Tracking Milestone Review"
+        },
+        {
+          "taskCode": "BTT-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Bug Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "taskNo": "BTT-2026-0003",
+          "priority": "Low",
+          "dueDate": "2026-05-03",
+          "title": "Bug Tracking Release Checklist"
+        },
+        {
+          "taskCode": "BTT-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Bug Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "taskNo": "BTT-2026-0004",
+          "priority": "Critical",
+          "dueDate": "2026-05-04",
+          "title": "Bug Tracking Sprint Task"
+        },
+        {
+          "taskCode": "BTT-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Bug Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "taskNo": "BTT-2026-0005",
+          "priority": "High",
+          "dueDate": "2026-05-05",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "taskCode": "BTT-2026-0006",
+          "name": "Isha Nair",
+          "category": "Bug Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "taskNo": "BTT-2026-0006",
+          "priority": "Medium",
+          "dueDate": "2026-05-06",
+          "title": "Bug Tracking Milestone Review"
+        }
+      ]
+    },
+    {
+      "name": "BugTrackingIssue",
+      "plural": "Bug Tracking Issues",
+      "route": "/bug-tracking-issues",
+      "seed": [
+        {
+          "issueCode": "BTI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Bug Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "issueNo": "BTI-2026-0001",
+          "severity": "High",
+          "reportedDate": "2026-05-01",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "issueCode": "BTI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Bug Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "issueNo": "BTI-2026-0002",
+          "severity": "Medium",
+          "reportedDate": "2026-05-02",
+          "title": "Bug Tracking Milestone Review"
+        },
+        {
+          "issueCode": "BTI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Bug Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "issueNo": "BTI-2026-0003",
+          "severity": "Low",
+          "reportedDate": "2026-05-03",
+          "title": "Bug Tracking Release Checklist"
+        },
+        {
+          "issueCode": "BTI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Bug Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "issueNo": "BTI-2026-0004",
+          "severity": "Critical",
+          "reportedDate": "2026-05-04",
+          "title": "Bug Tracking Sprint Task"
+        },
+        {
+          "issueCode": "BTI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Bug Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "issueNo": "BTI-2026-0005",
+          "severity": "High",
+          "reportedDate": "2026-05-05",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "issueCode": "BTI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Bug Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "issueNo": "BTI-2026-0006",
+          "severity": "Medium",
+          "reportedDate": "2026-05-06",
+          "title": "Bug Tracking Milestone Review"
+        }
+      ]
+    },
+    {
+      "name": "BugTrackingMilestone",
+      "plural": "Bug Tracking Milestones",
+      "route": "/bug-tracking-milestones",
+      "seed": [
+        {
+          "milestoneCode": "BTM-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Bug Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "milestoneNo": "BTM-2026-0001",
+          "targetDate": "2026-05-01",
+          "completionRate": "Northstar Operations Bug Tracking Milestone 1",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "milestoneCode": "BTM-2026-0002",
+          "name": "Diya Patel",
+          "category": "Bug Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "milestoneNo": "BTM-2026-0002",
+          "targetDate": "2026-05-02",
+          "completionRate": "Greenfield Services Bug Tracking Milestone 2",
+          "title": "Bug Tracking Milestone Review"
+        },
+        {
+          "milestoneCode": "BTM-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Bug Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "milestoneNo": "BTM-2026-0003",
+          "targetDate": "2026-05-03",
+          "completionRate": "BluePeak Solutions Bug Tracking Milestone 3",
+          "title": "Bug Tracking Release Checklist"
+        },
+        {
+          "milestoneCode": "BTM-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Bug Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "milestoneNo": "BTM-2026-0004",
+          "targetDate": "2026-05-04",
+          "completionRate": "MetroCare Group Bug Tracking Milestone 4",
+          "title": "Bug Tracking Sprint Task"
+        },
+        {
+          "milestoneCode": "BTM-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Bug Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "milestoneNo": "BTM-2026-0005",
+          "targetDate": "2026-05-05",
+          "completionRate": "Sunrise Associates Bug Tracking Milestone 5",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "milestoneCode": "BTM-2026-0006",
+          "name": "Isha Nair",
+          "category": "Bug Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "milestoneNo": "BTM-2026-0006",
+          "targetDate": "2026-05-06",
+          "completionRate": "Vertex Admin Office Bug Tracking Milestone 6",
+          "title": "Bug Tracking Milestone Review"
+        }
+      ]
+    },
+    {
+      "name": "BugTrackingTeamMember",
+      "plural": "Bug Tracking Team Members",
+      "route": "/bug-tracking-team-members",
+      "seed": [
+        {
+          "teamMemberCode": "BTTM-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Bug Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "memberCode": "BTTM-2026-0001",
+          "role": "Bug Operations",
+          "allocation": "Pune",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "teamMemberCode": "BTTM-2026-0002",
+          "name": "Diya Patel",
+          "category": "Bug Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "memberCode": "BTTM-2026-0002",
+          "role": "Bug Service",
+          "allocation": "Mumbai",
+          "title": "Bug Tracking Milestone Review"
+        },
+        {
+          "teamMemberCode": "BTTM-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Bug Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "memberCode": "BTTM-2026-0003",
+          "role": "Bug Review",
+          "allocation": "Bengaluru",
+          "title": "Bug Tracking Release Checklist"
+        },
+        {
+          "teamMemberCode": "BTTM-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Bug Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "memberCode": "BTTM-2026-0004",
+          "role": "Bug Support",
+          "allocation": "Hyderabad",
+          "title": "Bug Tracking Sprint Task"
+        },
+        {
+          "teamMemberCode": "BTTM-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Bug Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "memberCode": "BTTM-2026-0005",
+          "role": "Bug Operations",
+          "allocation": "Ahmedabad",
+          "title": "Bug Tracking Bug Ticket"
+        },
+        {
+          "teamMemberCode": "BTTM-2026-0006",
+          "name": "Isha Nair",
+          "category": "Bug Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "memberCode": "BTTM-2026-0006",
+          "role": "Bug Service",
+          "allocation": "Jaipur",
+          "title": "Bug Tracking Milestone Review"
+        }
+      ]
+    }
+  ]
+}
